@@ -107,10 +107,12 @@ $$\frac{d^2\phi}{dx^2} = \frac{e n_s}{\varepsilon_0}
 Multiply by $d\phi/dx$ and integrate from $0$ to $x$, using $\phi(0)=0$ and
 $\phi'(0)\simeq0$ (the sheath edge is where the field is still weak):
 
-$$\frac12\left(\frac{d\phi}{dx}\right)^{2}
-= \frac{e n_s}{\varepsilon_0}\left\{
+```math
+\frac{1}{2}\left(\frac{d\phi}{dx}\right)^{2}
+= \frac{e n_s}{\varepsilon_0}\left\lbrace
 \frac{k_BT_e}{e}\left[e^{e\phi/k_BT_e}-1\right]
-+ \frac{Mu_s^2}{e}\left[\sqrt{1-\frac{2e\phi}{Mu_s^2}}-1\right]\right\}$$
++ \frac{Mu_s^2}{e}\left[\sqrt{1-\frac{2e\phi}{Mu_s^2}}-1\right]\right\rbrace
+```
 
 ### The inequality
 
